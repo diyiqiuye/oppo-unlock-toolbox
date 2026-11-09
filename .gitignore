@@ -11,6 +11,10 @@ downloads/
 resources/
 state.json
 
+# Core/Downloads 是源码目录，不能被上面的 downloads/ 规则误伤
+!csharp/OppoUnlockToolbox.Core/Downloads/
+!csharp/OppoUnlockToolbox.Core/Downloads/**
+
 # 临时文件
 *.tmp
 *.log
